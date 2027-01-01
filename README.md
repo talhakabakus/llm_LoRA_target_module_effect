@@ -1,23 +1,10 @@
-# Where to Adapt at a Fixed Budget
+# LoRA Target-Module Selection: A Parameter-Matched Comparison on Qwen2.5-1.5B
 
 Code, run records and test predictions for the manuscript
 
 > A. T. Kabakus, "Where to Adapt at a Fixed Budget: A Parameter-Matched Study of LoRA Target-Module Selection on Two Classification Tasks."
 
 The study compares LoRA target-module configurations of Qwen2.5-1.5B. In this model the key and value projections, and likewise the query and output projections, have identical dimensions, so adapting one or the other costs exactly the same number of parameters and placement can be compared at a fixed budget.
-
-## Main results
-
-Differences in test Macro-F1 in percentage points, averaged over seeds 42, 123 and 2024, with 95% paired bootstrap intervals.
-
-| Contrast | TweetEval sentiment | 20 Newsgroups |
-|---|---|---|
-| V-only − K-only (equal budget) | +2.15 [+1.66, +2.64] | +1.76 [+1.20, +2.33] |
-| O-only − Q-only (equal budget) | +1.41 [+0.93, +1.88] | +1.84 [+1.32, +2.36] |
-| V+O − Q+K (equal budget) | +1.99 [+1.51, +2.46] | not run |
-| V-only − Attention+MLP (more than 21 times the budget) | +0.03 [−0.41, +0.47] | −2.03 [−2.58, −1.51] |
-
-At a fixed budget the value and output projections are the better targets on both datasets. Whether a larger budget helps depends on the task and on the learning rate.
 
 ## Repository layout
 
