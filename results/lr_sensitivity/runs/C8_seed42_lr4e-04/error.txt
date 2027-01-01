@@ -1,0 +1,4 @@
+Traceback (most recent call last):
+  File "/kaggle/working/lora_lr_sensitivity_runner.py", line 865, in run_one
+    raise FloatingPointError(
+FloatingPointError: Non-finite loss at epoch 2, batch 3368

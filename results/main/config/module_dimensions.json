@@ -1,0 +1,35 @@
+{
+    "q_proj": {
+        "input_features": 1536,
+        "output_features": 1536
+    },
+    "k_proj": {
+        "input_features": 1536,
+        "output_features": 256
+    },
+    "v_proj": {
+        "input_features": 1536,
+        "output_features": 256
+    },
+    "o_proj": {
+        "input_features": 1536,
+        "output_features": 1536
+    },
+    "gate_proj": {
+        "input_features": 1536,
+        "output_features": 8960
+    },
+    "up_proj": {
+        "input_features": 1536,
+        "output_features": 8960
+    },
+    "down_proj": {
+        "input_features": 8960,
+        "output_features": 1536
+    },
+    "score": {
+        "input_features": 1536,
+        "output_features": 3,
+        "bias": false
+    }
+}

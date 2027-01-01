@@ -1,0 +1,58 @@
+{
+  "run_id": "C1_seed42",
+  "experiment_id": "C1",
+  "condition": "q_only",
+  "seed": 42,
+  "model": "Qwen/Qwen2.5-1.5B",
+  "target_modules": [
+    "q_proj"
+  ],
+  "max_length": 128,
+  "lora_r": 8,
+  "lora_alpha": 16,
+  "lora_dropout": 0.05,
+  "learning_rate": 0.0002,
+  "weight_decay": 0.01,
+  "epochs": 3,
+  "micro_batch_size": 8,
+  "gradient_accumulation_steps": 2,
+  "effective_batch_size": 16,
+  "warmup_ratio": 0.05,
+  "warmup_steps": 428,
+  "micro_batches_per_epoch": 5702,
+  "optimizer_steps_per_epoch": 2851,
+  "total_optimizer_steps": 8553,
+  "best_epoch": 3,
+  "validation_loss": 0.592228394985199,
+  "validation_accuracy": 0.7395,
+  "validation_macro_f1": 0.7277972675126444,
+  "validation_weighted_f1": 0.7402553827421519,
+  "test_loss": 0.6607957573171471,
+  "test_accuracy": 0.7127971344838815,
+  "test_macro_f1": 0.7121479007943844,
+  "test_weighted_f1": 0.7128317002761984,
+  "test_confusion_matrix": [
+    [
+      2899,
+      963,
+      110
+    ],
+    [
+      1070,
+      4092,
+      775
+    ],
+    [
+      52,
+      558,
+      1765
+    ]
+  ],
+  "trainable_parameters": 692736,
+  "total_parameters": 1544411648,
+  "trainable_ratio_percent": 0.04485436255917179,
+  "training_time_sec": 2462.0338649749756,
+  "peak_gpu_memory_allocated_gb": 4.823061943054199,
+  "peak_gpu_memory_reserved_gb": 5.626953125,
+  "timestamp": "2026-12-29T17:51:48.002636"
+}

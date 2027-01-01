@@ -1,0 +1,52 @@
+{
+  "dataset": "SetFit/20_newsgroups",
+  "train_raw": 11314,
+  "test_raw": 7532,
+  "train_empty_removed": 300,
+  "test_empty_removed": 215,
+  "train_overlap_with_test_removed": 12,
+  "train_duplicates_removed": 38,
+  "train": {
+    "examples": 9867,
+    "median_tokens": 131.0,
+    "truncated_fraction": 0.5058275058275058,
+    "class_min": 324,
+    "class_max": 531
+  },
+  "validation": {
+    "examples": 1097,
+    "median_tokens": 120.0,
+    "truncated_fraction": 0.47766636280765723,
+    "class_min": 36,
+    "class_max": 59
+  },
+  "test": {
+    "examples": 7317,
+    "median_tokens": 127.0,
+    "truncated_fraction": 0.4943282766160995,
+    "class_min": 245,
+    "class_max": 391
+  },
+  "label_names": [
+    "alt.atheism",
+    "comp.graphics",
+    "comp.os.ms-windows.misc",
+    "comp.sys.ibm.pc.hardware",
+    "comp.sys.mac.hardware",
+    "comp.windows.x",
+    "misc.forsale",
+    "rec.autos",
+    "rec.motorcycles",
+    "rec.sport.baseball",
+    "rec.sport.hockey",
+    "sci.crypt",
+    "sci.electronics",
+    "sci.med",
+    "sci.space",
+    "soc.religion.christian",
+    "talk.politics.guns",
+    "talk.politics.mideast",
+    "talk.politics.misc",
+    "talk.religion.misc"
+  ]
+}

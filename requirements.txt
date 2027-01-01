@@ -1,0 +1,6 @@
+# For the scripts in analysis/ (tested with these versions, Python 3.13).
+# The figures have their own pinned file: figures/requirements_figures.txt
+numpy==2.5.3
+pandas==3.0.5
+scipy==1.18.1
+scikit-learn==1.9.1
