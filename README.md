@@ -79,6 +79,10 @@ The reported protocol is the one defined in the unified runner: 3 epochs, learni
 
 Data and model sources: [TweetEval](https://huggingface.co/datasets/cardiffnlp/tweet_eval), [20 Newsgroups](https://huggingface.co/datasets/SetFit/20_newsgroups), [Qwen2.5-1.5B](https://huggingface.co/Qwen/Qwen2.5-1.5B). They remain subject to their own terms.
 
+## License
+
+Released under the [MIT License](LICENSE). The Liberation Sans fonts in `figures/fonts/` are covered by the SIL Open Font License (`figures/fonts/OFL.txt`).
+
 ## Contact
 
 Abdullah Talha Kabakus, Department of Computer Engineering, Duzce University (talhakabakus@duzce.edu.tr)
