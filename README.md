@@ -1,8 +1,6 @@
-# LoRA Target-Module Selection: A Parameter-Matched Comparison on Qwen2.5-1.5B
+# Where to Adapt at a Fixed Budget: A Parameter-Matched Study of LoRA Target-Module Selection on Two Classification Tasks
 
-Code, run records and test predictions for the manuscript
-
-> A. T. Kabakus, "Where to Adapt at a Fixed Budget: A Parameter-Matched Study of LoRA Target-Module Selection on Two Classification Tasks."
+Code, run records and test predictions for the manuscript of the same title by A. T. Kabakus.
 
 The study compares LoRA target-module configurations of Qwen2.5-1.5B. In this model the key and value projections, and likewise the query and output projections, have identical dimensions, so adapting one or the other costs exactly the same number of parameters and placement can be compared at a fixed budget.
 
